@@ -1,0 +1,1 @@
+__FINITE_MATH_ONLY__ malaka project
