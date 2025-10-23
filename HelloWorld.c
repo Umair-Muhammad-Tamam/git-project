@@ -11,4 +11,4 @@ int coba
 makan siang
     apa itu
         kalau aku
-            pisang goreng
+            pisang goreng enak
